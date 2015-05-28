@@ -31,7 +31,7 @@
     *  @return   缩放后的图片
     */
 	public Bitmap compressBySize(String pathName, int targetWidth, int targetHeight) {
-		BitmapFactory.options options = new BitmapFactory.Options();
+		BitmapFactory.Options options = new BitmapFactory.Options();
 		
 		/* 不解析图片，只获取图片头部信息 */
 		options.inJustDecodeBounds = true;  
@@ -72,7 +72,7 @@
 		ByteArrayOutputStream baos = new ByteArrayOutputStream();
 		bitmap.compress(Bitmap.CompressFormat.JPEG, 100, baos);
 		
-		BitmapFactory.options options = new BitmapFactory.Options();	
+		BitmapFactory.Options options = new BitmapFactory.Options();	
 		/* 不解析图片，只获取图片头部信息 */
 		options.inJustDecodeBounds = true;  
 		bitmap = BitmapFactory.decodeByteArray(baos.toByteArray(), 0, baos.toByteArray().length,  options);
